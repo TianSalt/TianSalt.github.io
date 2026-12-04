@@ -1,0 +1,16 @@
+en/accessibility.md
+  h_5887d2b1faadbe 5,7,11
+en/tutorials/riichi-mahjong/chapter-01/3.md
+  h_5887d2b1faadbe 76,84,114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.12",
+  "base_commit_sha": "5321ffdc45b1e02b452b8f834b514ceffabe21bd",
+  "prompts": {},
+  "humans": {
+    "h_5887d2b1faadbe": {
+      "author": "Ge Chang <gechang10@h-partners.com>"
+    }
+  }
+}
