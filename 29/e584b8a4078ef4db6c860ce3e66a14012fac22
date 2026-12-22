@@ -1,0 +1,51 @@
+ja/tutorials/riichi-mahjong/index.md
+  s_4873dd9667e342::t_1b8155a0fd76f0 10
+  s_4873dd9667e342::t_f8fbed7823a2ac 6
+  s_4873dd9667e342::t_0183b0ccd027bb 8
+en/tutorials/riichi-mahjong/chapter-01/2.md
+  s_4873dd9667e342::t_161fa5d9283d3d 13,19,22,24,27,42-43,96,105,139,178,207,224,234,240,265,269,272,274,279
+  s_4873dd9667e342::t_d9eb7553d01874 7-8,29,47,109,133,167
+  s_4873dd9667e342::t_77c4d2b4615e5c 9
+en/tutorials/riichi-mahjong/index.md
+  s_4873dd9667e342::t_f6d6e2169c2728 6,8
+en/tutorials/riichi-mahjong/chapter-01/3.md
+  s_4873dd9667e342::t_ec4250ce2c7a94 43,96,105-106,110,130,136,154,156,166,174,182,198,206,210,220,232,234,238,244,250,252,256,262,268,270,294,308,320
+  s_4873dd9667e342::t_77c4d2b4615e5c 9
+  s_4873dd9667e342::t_3e43e801b9e1c7 7-8,74,86,90,116-118
+ja/tutorials/riichi-mahjong/chapter-01/2.md
+  s_4873dd9667e342::t_4af792a4a43bee 149,170
+  s_4873dd9667e342::t_1c083b22b6ecfa 7,11,15,23,33,36,42,45,80,99,106,141,249
+zh-Hant/tutorials/riichi-mahjong/chapter-01/1.md
+  s_4873dd9667e342::t_9035d717c607eb 162
+ja/tutorials/riichi-mahjong/chapter-01/1.md
+  s_4873dd9667e342::t_1c083b22b6ecfa 7,28,116,118,144,160,179,202
+  s_4873dd9667e342::t_4af792a4a43bee 56,90
+en/tutorials/riichi-mahjong/chapter-01/1.md
+  s_4873dd9667e342::t_fe9a0edc7c4ab5 28,43,58,60,98,122,124,126,150,154,158,168,174,187,216
+  s_4873dd9667e342::t_77c4d2b4615e5c 7
+  s_4873dd9667e342::t_5cf20890f0f717 9
+ja/tutorials/riichi-mahjong/chapter-01/3.md
+  s_4873dd9667e342::t_4af792a4a43bee 7-8,33,116,128,136,256
+  s_4873dd9667e342::t_1c083b22b6ecfa 9,72,78,84,88,103-104,112,122,164,206,208,226,232,238,244,250,266,270,278,282,298,306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "5.30.15",
+  "base_commit_sha": "29e584b8a4078ef4db6c860ce3e66a14012fac22",
+  "prompts": {},
+  "sessions": {
+    "s_4873dd9667e342": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c53-fdb7-70f1-b5d0-a8b0cf48ad99",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Ge Chang <gechang10@h-partners.com>",
+      "custom_attributes": {
+        "stats_models": {"gpt-6.3-astra":{"additions":158,"deletions":150}},
+        "stats_total_additions": 158,
+        "stats_total_deletions": 150
+      }
+    }
+  }
+}
