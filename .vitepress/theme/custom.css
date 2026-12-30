@@ -129,7 +129,10 @@ samp {
 
 body {
   overflow-wrap: break-word;
-  text-autospace: normal;
+
+  &:lang(zh-Hant) {
+    text-autospace: normal;
+  }
 
   .vp-doc {
     :is(:lang(zh-Hant), :lang(ja-JP)) {

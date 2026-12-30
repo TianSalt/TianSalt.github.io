@@ -1,8 +1,11 @@
 ---
 title: 記事
+lastUpdated: false
 ---
+<script setup>
+import EntryList from "../../.vitepress/theme/components/EntryList.vue"
+</script>
+
 # 記事
 
-> ⚠️ これはレイアウトテスト用のAI生成ダミーページです。
-
-記事セクションへようこそ。ここでは様々なトピックに関する詳細な記事を見つけることができます。
+<EntryList />

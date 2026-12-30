@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 読み始める
-      link: /ja/posts/hello
+      link: /ja/posts/
     - theme: alt
       text: GitHub
       link: https://github.com
@@ -21,7 +21,7 @@ features:
   - icon: 📝
     title: 日記
     details: 日常と奇跡
-    link: /ja/posts/hello
+    link: /ja/posts/
   - icon: 📰
     title: 記事
     details: あれやこれや

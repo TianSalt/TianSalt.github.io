@@ -7,7 +7,7 @@ export default {
     nav: [
       { text: "ホーム", link: "/ja/" },
       { text: "ノート", link: "/ja/notes/" },
-      { text: "日記", link: "/ja/posts/hello" },
+      { text: "日記", link: "/ja/posts/" },
       { text: "記事", link: "/ja/articles/" },
       { text: "チュートリアル", link: "/ja/tutorials/" },
       { text: "ガイド", link: "/ja/accessibility" },
@@ -22,7 +22,10 @@ export default {
       "/ja/posts/": [
         {
           text: "日記",
-          items: [{ text: "こんにちは、世界！", link: "/ja/posts/hello" }],
+          items: [
+            { text: "日記一覧", link: "/ja/posts/" },
+            { text: "2027年のカレンダー", link: "/ja/posts/calendar-2027" },
+          ],
         },
       ],
       "/ja/articles/": [
@@ -30,10 +33,7 @@ export default {
           text: "記事",
           items: [
             { text: "記事ホーム", link: "/ja/articles/" },
-            {
-              text: "VitePressを始めよう",
-              link: "/ja/articles/getting-started-with-vitepress",
-            },
+            { text: "辰交暦", link: "/ja/articles/chenjiao" },
           ],
         },
       ],

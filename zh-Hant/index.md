@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 開始閱讀
-      link: /zh-Hant/posts/hello
+      link: /zh-Hant/posts/
     - theme: alt
       text: GitHub
       link: https://github.com
@@ -21,7 +21,7 @@ features:
   - icon: 📝
     title: 日誌
     details: 日常與奇蹟
-    link: /zh-Hant/posts/hello
+    link: /zh-Hant/posts/
   - icon: 📰
     title: 文章
     details: 雜七雜八

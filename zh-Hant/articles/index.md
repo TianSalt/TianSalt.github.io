@@ -1,8 +1,11 @@
 ---
 title: 文章
+lastUpdated: false
 ---
+<script setup>
+import EntryList from "../../.vitepress/theme/components/EntryList.vue"
+</script>
+
 # 文章
 
-> ⚠️ 這是一個 AI 生成的測試頁面，僅用於版面測試。
-
-歡迎來到文章區。在這裡您可以找到各種主題的深度文章。
+<EntryList />

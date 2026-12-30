@@ -7,7 +7,7 @@ export default {
     nav: [
       { text: "Home", link: "/en/" },
       { text: "Notes", link: "/en/notes/" },
-      { text: "Journal", link: "/en/posts/hello" },
+      { text: "Journal", link: "/en/posts/" },
       { text: "Articles", link: "/en/articles/" },
       { text: "Tutorials", link: "/en/tutorials/" },
       { text: "Guide", link: "/en/accessibility" },
@@ -22,7 +22,10 @@ export default {
       "/en/posts/": [
         {
           text: "Journal",
-          items: [{ text: "Hello, World!", link: "/en/posts/hello" }],
+          items: [
+            { text: "Journal Index", link: "/en/posts/" },
+            { text: "2027 Calendar", link: "/en/posts/calendar-2027" },
+          ],
         },
       ],
       "/en/articles/": [
@@ -30,10 +33,7 @@ export default {
           text: "Articles",
           items: [
             { text: "Articles Home", link: "/en/articles/" },
-            {
-              text: "Getting Started with VitePress",
-              link: "/en/articles/getting-started-with-vitepress",
-            },
+            { text: "Chenjiao Calendar", link: "/en/articles/chenjiao" },
           ],
         },
       ],

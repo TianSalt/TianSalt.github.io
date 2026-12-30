@@ -1,0 +1,201 @@
+<svg font-family="'IBM Plex Sans', 'IBM Plex Sans JP', 'IBM Plex Sans TC', 'Hiragino Sans', 'Yu Gothic', Meiryo, 'Noto Sans CJK JP', sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 570" fill="#203348" text-anchor="middle">
+<defs>
+  <path id="chen-TEX-N-31" d="M213 578L200 573Q186 568 160 563T102 556H83V602H102Q149 604 189 617T245 641T273 663Q275 666 285 666Q294 666 302 660V361L303 61Q310 54 315 52T339 48T401 46H427V0H416Q395 3 257 3Q121 3 100 0H88V46H114Q136 46 152 46T177 47T193 50T201 52T207 57T213 61V578Z"/>
+  <path id="chen-TEX-N-36" d="M42 313Q42 476 123 571T303 666Q372 666 402 630T432 550Q432 525 418 510T379 495Q356 495 341 509T326 548Q326 592 373 601Q351 623 311 626Q240 626 194 566Q147 500 147 364L148 360Q153 366 156 373Q197 433 263 433H267Q313 433 348 414Q372 400 396 374T435 317Q456 268 456 210V192Q456 169 451 149Q440 90 387 34T253 -22Q225 -22 199 -14T143 16T92 75T56 172T42 313ZM257 397Q227 397 205 380T171 335T154 278T148 216Q148 133 160 97T198 39Q222 21 251 21Q302 21 329 59Q342 77 347 104T352 209Q352 289 347 316T329 361Q302 397 257 397Z"/>
+  <path id="chen-TEX-N-2264" d="M674 636Q682 636 688 630T694 615T687 601Q686 600 417 472L151 346L399 228Q687 92 691 87Q694 81 694 76Q694 58 676 56H670L382 192Q92 329 90 331Q83 336 83 348Q84 359 96 365Q104 369 382 500T665 634Q669 636 674 636ZM84 -118Q84 -108 99 -98H678Q694 -104 694 -118Q694 -130 679 -138H98Q84 -131 84 -118Z"/>
+  <path id="chen-TEX-I-1D451" d="M366 683Q367 683 438 688T511 694Q523 694 523 686Q523 679 450 384T375 83T374 68Q374 26 402 26Q411 27 422 35Q443 55 463 131Q469 151 473 152Q475 153 483 153H487H491Q506 153 506 145Q506 140 503 129Q490 79 473 48T445 8T417 -8Q409 -10 393 -10Q359 -10 336 5T306 36L300 51Q299 52 296 50Q294 48 292 46Q233 -10 172 -10Q117 -10 75 30T33 157Q33 205 53 255T101 341Q148 398 195 420T280 442Q336 442 364 400Q369 394 369 396Q370 400 396 505T424 616Q424 629 417 632T378 637H357Q351 643 351 645T353 664Q358 683 366 683ZM352 326Q329 405 277 405Q242 405 210 374T160 293Q131 214 119 129Q119 126 119 118T118 106Q118 61 136 44T179 26Q233 26 290 98L298 109L352 326Z"/>
+  <path id="chen-TEX-N-33" d="M127 463Q100 463 85 480T69 524Q69 579 117 622T233 665Q268 665 277 664Q351 652 390 611T430 522Q430 470 396 421T302 350L299 348Q299 347 308 345T337 336T375 315Q457 262 457 175Q457 96 395 37T238 -22Q158 -22 100 21T42 130Q42 158 60 175T105 193Q133 193 151 175T169 130Q169 119 166 110T159 94T148 82T136 74T126 70T118 67L114 66Q165 21 238 21Q293 21 321 74Q338 107 338 175V195Q338 290 274 322Q259 328 213 329L171 330L168 332Q166 335 166 348Q166 366 174 366Q202 366 232 371Q266 376 294 413T322 525V533Q322 590 287 612Q265 626 240 626Q208 626 181 615T143 592T132 580H135Q138 579 143 578T153 573T165 566T175 555T183 540T186 520Q186 498 172 481T127 463Z"/>
+  <path id="chen-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+  <path id="chen-TEX-N-2C" d="M78 35T78 60T94 103T137 121Q165 121 187 96T210 8Q210 -27 201 -60T180 -117T154 -158T130 -185T117 -194Q113 -194 104 -185T95 -172Q95 -168 106 -156T131 -126T157 -76T173 -3V9L172 8Q170 7 167 6T161 3T152 1T140 0Q113 0 96 17Z"/>
+  <path id="chen-TEX-N-AF" d="M69 544V590H430V544H69Z"/>
+  <path id="chen-TEX-N-3D" d="M56 347Q56 360 70 367H707Q722 359 722 347Q722 336 708 328L390 327H72Q56 332 56 347ZM56 153Q56 168 72 173H708Q722 163 722 153Q722 140 707 133H70Q56 140 56 153Z"/>
+  <path id="chen-TEX-N-32" d="M109 429Q82 429 66 447T50 491Q50 562 103 614T235 666Q326 666 387 610T449 465Q449 422 429 383T381 315T301 241Q265 210 201 149L142 93L218 92Q375 92 385 97Q392 99 409 186V189H449V186Q448 183 436 95T421 3V0H50V19V31Q50 38 56 46T86 81Q115 113 136 137Q145 147 170 174T204 211T233 244T261 278T284 308T305 340T320 369T333 401T340 431T343 464Q343 527 309 573T212 619Q179 619 154 602T119 569T109 550Q109 549 114 549Q132 549 151 535T170 489Q170 464 154 447T109 429Z"/>
+  <path id="chen-TEX-N-2E" d="M78 60Q78 84 95 102T138 120Q162 120 180 104T199 61Q199 36 182 18T139 0T96 17T78 60Z"/>
+  <path id="chen-TEX-N-35" d="M164 157Q164 133 148 117T109 101H102Q148 22 224 22Q294 22 326 82Q345 115 345 210Q345 313 318 349Q292 382 260 382H254Q176 382 136 314Q132 307 129 306T114 304Q97 304 95 310Q93 314 93 485V614Q93 664 98 664Q100 666 102 666Q103 666 123 658T178 642T253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q328 538 205 538Q174 538 149 544L139 546V374Q158 388 169 396T205 412T256 420Q337 420 393 355T449 201Q449 109 385 44T229 -22Q148 -22 99 32T50 154Q50 178 61 192T84 210T107 214Q132 214 148 197T164 157Z"/>
+  <path id="chen-TEX-N-38" d="M70 417T70 494T124 618T248 666Q319 666 374 624T429 515Q429 485 418 459T392 417T361 389T335 371T324 363L338 354Q352 344 366 334T382 323Q457 264 457 174Q457 95 399 37T249 -22Q159 -22 101 29T43 155Q43 263 172 335L154 348Q133 361 127 368Q70 417 70 494ZM286 386L292 390Q298 394 301 396T311 403T323 413T334 425T345 438T355 454T364 471T369 491T371 513Q371 556 342 586T275 624Q268 625 242 625Q201 625 165 599T128 534Q128 511 141 492T167 463T217 431Q224 426 228 424L286 386ZM250 21Q308 21 350 55T392 137Q392 154 387 169T375 194T353 216T330 234T301 253T274 270Q260 279 244 289T218 306L210 311Q204 311 181 294T133 239T107 157Q107 98 150 60T250 21Z"/>
+  <path id="chen-TEX-N-34" d="M462 0Q444 3 333 3Q217 3 199 0H190V46H221Q241 46 248 46T265 48T279 53T286 61Q287 63 287 115V165H28V211L179 442Q332 674 334 675Q336 677 355 677H373L379 671V211H471V165H379V114Q379 73 379 66T385 54Q393 47 442 46H471V0H462ZM293 211V545L74 212L183 211H293Z"/>
+  <path id="chen-TEX-N-37" d="M55 458Q56 460 72 567L88 674Q88 676 108 676H128V672Q128 662 143 655T195 646T364 644H485V605L417 512Q408 500 387 472T360 435T339 403T319 367T305 330T292 284T284 230T278 162T275 80Q275 66 275 52T274 28V19Q270 2 255 -10T221 -22Q210 -22 200 -19T179 0T168 40Q168 198 265 368Q285 400 349 489L395 552H302Q128 552 119 546Q113 543 108 522T98 479L95 458V455H55V458Z"/>
+  <path id="chen-TEX-N-39" d="M352 287Q304 211 232 211Q154 211 104 270T44 396Q42 412 42 436V444Q42 537 111 606Q171 666 243 666Q245 666 249 666T257 665H261Q273 665 286 663T323 651T370 619T413 560Q456 472 456 334Q456 194 396 97Q361 41 312 10T208 -22Q147 -22 108 7T68 93T121 149Q143 149 158 135T173 96Q173 78 164 65T148 49T135 44L131 43Q131 41 138 37T164 27T206 22H212Q272 22 313 86Q352 142 352 280V287ZM244 248Q292 248 321 297T351 430Q351 508 343 542Q341 552 337 562T323 588T293 615T246 625Q208 625 181 598Q160 576 154 546T147 441Q147 358 152 329T172 282Q197 248 244 248Z"/>
+</defs>
+<rect width="940" height="570" fill="#fafbfc"/>
+<text x="38" y="34" font-size="16">度数</text>
+<text x="38" y="229" font-size="16">0</text>
+<path stroke="#203348" stroke-width="1.1" d="M83.15 224h825.3"/>
+<text x="38" y="189" font-size="16">5,000</text>
+<path stroke="#bfcbd6" d="M83.15 184h825.3"/>
+<text x="38" y="149" font-size="16">10,000</text>
+<path stroke="#bfcbd6" d="M83.15 144h825.3"/>
+<text x="38" y="109" font-size="16">15,000</text>
+<path stroke="#bfcbd6" d="M83.15 104h825.3"/>
+<path stroke="#203348" stroke-width="0.7" d="M86.3 224v4 M92.6 224v4 M98.9 224v4 M105.2 224v4 M111.5 224v4 M117.8 224v4 M124.1 224v4 M130.4 224v4 M136.7 224v4 M149.3 224v4 M155.6 224v4 M161.9 224v4 M168.2 224v4 M174.5 224v4 M180.8 224v4 M187.1 224v4 M193.4 224v4 M199.7 224v4 M212.3 224v4 M218.6 224v4 M224.9 224v4 M231.2 224v4 M237.5 224v4 M243.8 224v4 M250.1 224v4 M256.4 224v4 M262.7 224v4 M275.3 224v4 M281.6 224v4 M287.9 224v4 M294.2 224v4 M300.5 224v4 M306.8 224v4 M313.1 224v4 M319.4 224v4 M325.7 224v4 M338.3 224v4 M344.6 224v4 M350.9 224v4 M357.2 224v4 M363.5 224v4 M369.8 224v4 M376.1 224v4 M382.4 224v4 M388.7 224v4 M401.3 224v4 M407.6 224v4 M413.9 224v4 M420.2 224v4 M426.5 224v4 M432.8 224v4 M439.1 224v4 M445.4 224v4 M451.7 224v4 M464.3 224v4 M470.6 224v4 M476.9 224v4 M483.2 224v4 M489.5 224v4 M495.8 224v4 M502.1 224v4 M508.4 224v4 M514.7 224v4 M527.3 224v4 M533.6 224v4 M539.9 224v4 M546.2 224v4 M552.5 224v4 M558.8 224v4 M565.1 224v4 M571.4 224v4 M577.7 224v4 M590.3 224v4 M596.6 224v4 M602.9 224v4 M609.2 224v4 M615.5 224v4 M621.8 224v4 M628.1 224v4 M634.4 224v4 M640.7 224v4 M653.3 224v4 M659.6 224v4 M665.9 224v4 M672.2 224v4 M678.5 224v4 M684.8 224v4 M691.1 224v4 M697.4 224v4 M703.7 224v4 M716.3 224v4 M722.6 224v4 M728.9 224v4 M735.2 224v4 M741.5 224v4 M747.8 224v4 M754.1 224v4 M760.4 224v4 M766.7 224v4 M779.3 224v4 M785.6 224v4 M791.9 224v4 M798.2 224v4 M804.5 224v4 M810.8 224v4 M817.1 224v4 M823.4 224v4 M829.7 224v4 M842.3 224v4 M848.6 224v4 M854.9 224v4 M861.2 224v4 M867.5 224v4 M873.8 224v4 M880.1 224v4 M886.4 224v4 M892.7 224v4 M905.3 224v4"/>
+<path stroke="#203348" stroke-width="1.1" d="M143 224v8 M206 224v8 M269 224v8 M332 224v8 M395 224v8 M458 224v8 M521 224v8 M584 224v8 M647 224v8 M710 224v8 M773 224v8 M836 224v8 M899 224v8"/>
+<text x="38" y="271" font-size="16">度数</text>
+<text x="38" y="531" font-size="16">0</text>
+<path stroke="#203348" stroke-width="1.1" d="M83.15 526h825.3"/>
+<text x="38" y="491" font-size="16">5,000</text>
+<path stroke="#bfcbd6" d="M83.15 486h825.3"/>
+<text x="38" y="451" font-size="16">10,000</text>
+<path stroke="#bfcbd6" d="M83.15 446h825.3"/>
+<text x="38" y="411" font-size="16">15,000</text>
+<path stroke="#bfcbd6" d="M83.15 406h825.3"/>
+<text x="38" y="371" font-size="16">20,000</text>
+<path stroke="#bfcbd6" d="M83.15 366h825.3"/>
+<text x="38" y="331" font-size="16">25,000</text>
+<path stroke="#bfcbd6" d="M83.15 326h825.3"/>
+<path stroke="#203348" stroke-width="0.7" d="M86.3 526v4 M92.6 526v4 M98.9 526v4 M105.2 526v4 M111.5 526v4 M117.8 526v4 M124.1 526v4 M130.4 526v4 M136.7 526v4 M149.3 526v4 M155.6 526v4 M161.9 526v4 M168.2 526v4 M174.5 526v4 M180.8 526v4 M187.1 526v4 M193.4 526v4 M199.7 526v4 M212.3 526v4 M218.6 526v4 M224.9 526v4 M231.2 526v4 M237.5 526v4 M243.8 526v4 M250.1 526v4 M256.4 526v4 M262.7 526v4 M275.3 526v4 M281.6 526v4 M287.9 526v4 M294.2 526v4 M300.5 526v4 M306.8 526v4 M313.1 526v4 M319.4 526v4 M325.7 526v4 M338.3 526v4 M344.6 526v4 M350.9 526v4 M357.2 526v4 M363.5 526v4 M369.8 526v4 M376.1 526v4 M382.4 526v4 M388.7 526v4 M401.3 526v4 M407.6 526v4 M413.9 526v4 M420.2 526v4 M426.5 526v4 M432.8 526v4 M439.1 526v4 M445.4 526v4 M451.7 526v4 M464.3 526v4 M470.6 526v4 M476.9 526v4 M483.2 526v4 M489.5 526v4 M495.8 526v4 M502.1 526v4 M508.4 526v4 M514.7 526v4 M527.3 526v4 M533.6 526v4 M539.9 526v4 M546.2 526v4 M552.5 526v4 M558.8 526v4 M565.1 526v4 M571.4 526v4 M577.7 526v4 M590.3 526v4 M596.6 526v4 M602.9 526v4 M609.2 526v4 M615.5 526v4 M621.8 526v4 M628.1 526v4 M634.4 526v4 M640.7 526v4 M653.3 526v4 M659.6 526v4 M665.9 526v4 M672.2 526v4 M678.5 526v4 M684.8 526v4 M691.1 526v4 M697.4 526v4 M703.7 526v4 M716.3 526v4 M722.6 526v4 M728.9 526v4 M735.2 526v4 M741.5 526v4 M747.8 526v4 M754.1 526v4 M760.4 526v4 M766.7 526v4 M779.3 526v4 M785.6 526v4 M791.9 526v4 M798.2 526v4 M804.5 526v4 M810.8 526v4 M817.1 526v4 M823.4 526v4 M829.7 526v4 M842.3 526v4 M848.6 526v4 M854.9 526v4 M861.2 526v4 M867.5 526v4 M873.8 526v4 M880.1 526v4 M886.4 526v4 M892.7 526v4 M905.3 526v4"/>
+<path stroke="#203348" stroke-width="1.1" d="M143 526v8 M206 526v8 M269 526v8 M332 526v8 M395 526v8 M458 526v8 M521 526v8 M584 526v8 M647 526v8 M710 526v8 M773 526v8 M836 526v8 M899 526v8"/>
+<text x="143" y="552" font-size="16">10</text>
+<text x="206" y="552" font-size="16">20</text>
+<text x="269" y="552" font-size="16">30</text>
+<text x="332" y="552" font-size="16">40</text>
+<text x="395" y="552" font-size="16">50</text>
+<text x="458" y="552" font-size="16">60</text>
+<text x="521" y="552" font-size="16">70</text>
+<text x="584" y="552" font-size="16">80</text>
+<text x="647" y="552" font-size="16">90</text>
+<text x="710" y="552" font-size="16">100</text>
+<text x="773" y="552" font-size="16">110</text>
+<text x="836" y="552" font-size="16">120</text>
+<text x="899" y="552" font-size="16">130</text>
+<text x="40" y="552" font-size="16">日番号</text>
+<text x="199" y="28" font-size="19">西方最大離角</text>
+<g role="img" aria-label="16 \le d \le 30,\quad \bar{d} = 22.58" color="#203348" transform="translate(123.66 52) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="36" href="#chen-TEX-N-36" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(1277.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(2333.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(3131.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(4187.1,0)"><use data-c="33" href="#chen-TEX-N-33"></use><use data-c="30" href="#chen-TEX-N-30" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(5187.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(5465.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(6631.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(7429.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(8485.3,0)"><use data-c="32" href="#chen-TEX-N-32"></use><use data-c="32" href="#chen-TEX-N-32" transform="translate(500,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1000,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(1278,0)"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(1778,0)"></use></g></g></g>
+</g>
+<rect fill="#994825" x="178.05" y="183.896" width="5.5" height="40.104"><title>西方最大離角 · 16日目 · 5013回</title></rect>
+<rect fill="#994825" x="184.35" y="109.744" width="5.5" height="114.256"><title>西方最大離角 · 17日目 · 14282回</title></rect>
+<rect fill="#994825" x="190.65" y="159.880" width="5.5" height="64.120"><title>西方最大離角 · 18日目 · 8015回</title></rect>
+<rect fill="#994825" x="196.95" y="174.800" width="5.5" height="49.200"><title>西方最大離角 · 19日目 · 6150回</title></rect>
+<rect fill="#994825" x="203.25" y="181.824" width="5.5" height="42.176"><title>西方最大離角 · 20日目 · 5272回</title></rect>
+<rect fill="#994825" x="209.55" y="185.184" width="5.5" height="38.816"><title>西方最大離角 · 21日目 · 4852回</title></rect>
+<rect fill="#994825" x="215.85" y="187.096" width="5.5" height="36.904"><title>西方最大離角 · 22日目 · 4613回</title></rect>
+<rect fill="#994825" x="222.15" y="187.888" width="5.5" height="36.112"><title>西方最大離角 · 23日目 · 4514回</title></rect>
+<rect fill="#994825" x="228.45" y="186.736" width="5.5" height="37.264"><title>西方最大離角 · 24日目 · 4658回</title></rect>
+<rect fill="#994825" x="234.75" y="184.680" width="5.5" height="39.320"><title>西方最大離角 · 25日目 · 4915回</title></rect>
+<rect fill="#994825" x="241.05" y="179.720" width="5.5" height="44.280"><title>西方最大離角 · 26日目 · 5535回</title></rect>
+<rect fill="#994825" x="247.35" y="170.800" width="5.5" height="53.200"><title>西方最大離角 · 27日目 · 6650回</title></rect>
+<rect fill="#994825" x="253.65" y="139.496" width="5.5" height="84.504"><title>西方最大離角 · 28日目 · 10563回</title></rect>
+<rect fill="#994825" x="259.95" y="137.976" width="5.5" height="86.024"><title>西方最大離角 · 29日目 · 10753回</title></rect>
+<rect fill="#994825" x="266.25" y="223.960" width="5.5" height="0.040"><title>西方最大離角 · 30日目 · 5回</title></rect>
+<text x="425" y="28" font-size="19">外合</text>
+<g role="img" aria-label="43 \le d \le 71,\quad \bar{d} = 58.85" color="#203348" transform="translate(349.66 52) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="34" href="#chen-TEX-N-34"></use><use data-c="33" href="#chen-TEX-N-33" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(1277.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(2333.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(3131.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(4187.1,0)"><use data-c="37" href="#chen-TEX-N-37"></use><use data-c="31" href="#chen-TEX-N-31" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(5187.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(5465.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(6631.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(7429.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(8485.3,0)"><use data-c="35" href="#chen-TEX-N-35"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(500,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1000,0)"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(1278,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(1778,0)"></use></g></g></g>
+</g>
+<rect fill="#256782" x="348.15" y="220.648" width="5.5" height="3.352"><title>外合 · 43日目 · 419回</title></rect>
+<rect fill="#256782" x="354.45" y="165.368" width="5.5" height="58.632"><title>外合 · 44日目 · 7329回</title></rect>
+<rect fill="#256782" x="360.75" y="182.000" width="5.5" height="42.000"><title>外合 · 45日目 · 5250回</title></rect>
+<rect fill="#256782" x="367.05" y="194.808" width="5.5" height="29.192"><title>外合 · 46日目 · 3649回</title></rect>
+<rect fill="#256782" x="373.35" y="199.880" width="5.5" height="24.120"><title>外合 · 47日目 · 3015回</title></rect>
+<rect fill="#256782" x="379.65" y="202.904" width="5.5" height="21.096"><title>外合 · 48日目 · 2637回</title></rect>
+<rect fill="#256782" x="385.95" y="204.568" width="5.5" height="19.432"><title>外合 · 49日目 · 2429回</title></rect>
+<rect fill="#256782" x="392.25" y="206.152" width="5.5" height="17.848"><title>外合 · 50日目 · 2231回</title></rect>
+<rect fill="#256782" x="398.55" y="206.664" width="5.5" height="17.336"><title>外合 · 51日目 · 2167回</title></rect>
+<rect fill="#256782" x="404.85" y="207.240" width="5.5" height="16.760"><title>外合 · 52日目 · 2095回</title></rect>
+<rect fill="#256782" x="411.15" y="208.024" width="5.5" height="15.976"><title>外合 · 53日目 · 1997回</title></rect>
+<rect fill="#256782" x="417.45" y="207.768" width="5.5" height="16.232"><title>外合 · 54日目 · 2029回</title></rect>
+<rect fill="#256782" x="423.75" y="208.352" width="5.5" height="15.648"><title>外合 · 55日目 · 1956回</title></rect>
+<rect fill="#256782" x="430.05" y="208.200" width="5.5" height="15.800"><title>外合 · 56日目 · 1975回</title></rect>
+<rect fill="#256782" x="436.35" y="207.896" width="5.5" height="16.104"><title>外合 · 57日目 · 2013回</title></rect>
+<rect fill="#256782" x="442.65" y="207.504" width="5.5" height="16.496"><title>外合 · 58日目 · 2062回</title></rect>
+<rect fill="#256782" x="448.95" y="207.208" width="5.5" height="16.792"><title>外合 · 59日目 · 2099回</title></rect>
+<rect fill="#256782" x="455.25" y="206.576" width="5.5" height="17.424"><title>外合 · 60日目 · 2178回</title></rect>
+<rect fill="#256782" x="461.55" y="205.792" width="5.5" height="18.208"><title>外合 · 61日目 · 2276回</title></rect>
+<rect fill="#256782" x="467.85" y="204.848" width="5.5" height="19.152"><title>外合 · 62日目 · 2394回</title></rect>
+<rect fill="#256782" x="474.15" y="203.328" width="5.5" height="20.672"><title>外合 · 63日目 · 2584回</title></rect>
+<rect fill="#256782" x="480.45" y="201.896" width="5.5" height="22.104"><title>外合 · 64日目 · 2763回</title></rect>
+<rect fill="#256782" x="486.75" y="199.440" width="5.5" height="24.560"><title>外合 · 65日目 · 3070回</title></rect>
+<rect fill="#256782" x="493.05" y="196.616" width="5.5" height="27.384"><title>外合 · 66日目 · 3423回</title></rect>
+<rect fill="#256782" x="499.35" y="192.432" width="5.5" height="31.568"><title>外合 · 67日目 · 3946回</title></rect>
+<rect fill="#256782" x="505.65" y="185.728" width="5.5" height="38.272"><title>外合 · 68日目 · 4784回</title></rect>
+<rect fill="#256782" x="511.95" y="172.936" width="5.5" height="51.064"><title>外合 · 69日目 · 6383回</title></rect>
+<rect fill="#256782" x="518.25" y="130.880" width="5.5" height="93.120"><title>外合 · 70日目 · 11640回</title></rect>
+<rect fill="#256782" x="524.55" y="184.024" width="5.5" height="39.976"><title>外合 · 71日目 · 4997回</title></rect>
+<text x="635" y="28" font-size="19">東方最大離角</text>
+<g role="img" aria-label="89 \le d \le 104,\quad \bar{d} = 95.23" color="#203348" transform="translate(556.16 52) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="38" href="#chen-TEX-N-38"></use><use data-c="39" href="#chen-TEX-N-39" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(1277.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(2333.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(3131.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(4187.1,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="30" href="#chen-TEX-N-30" transform="translate(500,0)"></use><use data-c="34" href="#chen-TEX-N-34" transform="translate(1000,0)"></use></g><g data-mml-node="mo" transform="translate(5687.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(5965.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(7131.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(7929.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(8985.3,0)"><use data-c="39" href="#chen-TEX-N-39"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(500,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1000,0)"></use><use data-c="32" href="#chen-TEX-N-32" transform="translate(1278,0)"></use><use data-c="33" href="#chen-TEX-N-33" transform="translate(1778,0)"></use></g></g></g>
+</g>
+<rect fill="#994825" x="637.95" y="220.616" width="5.5" height="3.384"><title>東方最大離角 · 89日目 · 423回</title></rect>
+<rect fill="#994825" x="644.25" y="132.896" width="5.5" height="91.104"><title>東方最大離角 · 90日目 · 11388回</title></rect>
+<rect fill="#994825" x="650.55" y="105.744" width="5.5" height="118.256"><title>東方最大離角 · 91日目 · 14782回</title></rect>
+<rect fill="#994825" x="656.85" y="145.880" width="5.5" height="78.120"><title>東方最大離角 · 92日目 · 9765回</title></rect>
+<rect fill="#994825" x="663.15" y="163.176" width="5.5" height="60.824"><title>東方最大離角 · 93日目 · 7603回</title></rect>
+<rect fill="#994825" x="669.45" y="174.832" width="5.5" height="49.168"><title>東方最大離角 · 94日目 · 6146回</title></rect>
+<rect fill="#994825" x="675.75" y="181.784" width="5.5" height="42.216"><title>東方最大離角 · 95日目 · 5277回</title></rect>
+<rect fill="#994825" x="682.05" y="186.152" width="5.5" height="37.848"><title>東方最大離角 · 96日目 · 4731回</title></rect>
+<rect fill="#994825" x="688.35" y="188.784" width="5.5" height="35.216"><title>東方最大離角 · 97日目 · 4402回</title></rect>
+<rect fill="#994825" x="694.65" y="189.968" width="5.5" height="34.032"><title>東方最大離角 · 98日目 · 4254回</title></rect>
+<rect fill="#994825" x="700.95" y="189.592" width="5.5" height="34.408"><title>東方最大離角 · 99日目 · 4301回</title></rect>
+<rect fill="#994825" x="707.25" y="186.040" width="5.5" height="37.960"><title>東方最大離角 · 100日目 · 4745回</title></rect>
+<rect fill="#994825" x="713.55" y="175.744" width="5.5" height="48.256"><title>東方最大離角 · 101日目 · 6032回</title></rect>
+<rect fill="#994825" x="719.85" y="159.336" width="5.5" height="64.664"><title>東方最大離角 · 102日目 · 8083回</title></rect>
+<rect fill="#994825" x="726.15" y="194.144" width="5.5" height="29.856"><title>東方最大離角 · 103日目 · 3732回</title></rect>
+<rect fill="#994825" x="732.45" y="222.992" width="5.5" height="1.008"><title>東方最大離角 · 104日目 · 126回</title></rect>
+<text x="831" y="28" font-size="19">翌日に内合</text>
+<g role="img" aria-label="105 \le d \le 131,\quad \bar{d} = 115.88" color="#203348" transform="translate(745.16 52) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="30" href="#chen-TEX-N-30" transform="translate(500,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(1000,0)"></use></g><g data-mml-node="mo" transform="translate(1777.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(2833.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(3631.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(4687.1,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="33" href="#chen-TEX-N-33" transform="translate(500,0)"></use><use data-c="31" href="#chen-TEX-N-31" transform="translate(1000,0)"></use></g><g data-mml-node="mo" transform="translate(6187.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(6465.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(7631.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(8429.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(9485.3,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="31" href="#chen-TEX-N-31" transform="translate(500,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(1000,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1500,0)"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(1778,0)"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(2278,0)"></use></g></g></g>
+</g>
+<rect fill="#256782" x="738.75" y="198.840" width="5.5" height="25.160"><title>翌日に内合 · 105日目 · 3145回</title></rect>
+<rect fill="#256782" x="745.05" y="126.992" width="5.5" height="97.008"><title>翌日に内合 · 106日目 · 12126回</title></rect>
+<rect fill="#256782" x="751.35" y="160.840" width="5.5" height="63.160"><title>翌日に内合 · 107日目 · 7895回</title></rect>
+<rect fill="#256782" x="757.65" y="180.488" width="5.5" height="43.512"><title>翌日に内合 · 108日目 · 5439回</title></rect>
+<rect fill="#256782" x="763.95" y="188.304" width="5.5" height="35.696"><title>翌日に内合 · 109日目 · 4462回</title></rect>
+<rect fill="#256782" x="770.25" y="193.616" width="5.5" height="30.384"><title>翌日に内合 · 110日目 · 3798回</title></rect>
+<rect fill="#256782" x="776.55" y="196.768" width="5.5" height="27.232"><title>翌日に内合 · 111日目 · 3404回</title></rect>
+<rect fill="#256782" x="782.85" y="199.648" width="5.5" height="24.352"><title>翌日に内合 · 112日目 · 3044回</title></rect>
+<rect fill="#256782" x="789.15" y="201.216" width="5.5" height="22.784"><title>翌日に内合 · 113日目 · 2848回</title></rect>
+<rect fill="#256782" x="795.45" y="202.880" width="5.5" height="21.120"><title>翌日に内合 · 114日目 · 2640回</title></rect>
+<rect fill="#256782" x="801.75" y="203.464" width="5.5" height="20.536"><title>翌日に内合 · 115日目 · 2567回</title></rect>
+<rect fill="#256782" x="808.05" y="204.528" width="5.5" height="19.472"><title>翌日に内合 · 116日目 · 2434回</title></rect>
+<rect fill="#256782" x="814.35" y="205.304" width="5.5" height="18.696"><title>翌日に内合 · 117日目 · 2337回</title></rect>
+<rect fill="#256782" x="820.65" y="206.088" width="5.5" height="17.912"><title>翌日に内合 · 118日目 · 2239回</title></rect>
+<rect fill="#256782" x="826.95" y="205.544" width="5.5" height="18.456"><title>翌日に内合 · 119日目 · 2307回</title></rect>
+<rect fill="#256782" x="833.25" y="205.856" width="5.5" height="18.144"><title>翌日に内合 · 120日目 · 2268回</title></rect>
+<rect fill="#256782" x="839.55" y="205.936" width="5.5" height="18.064"><title>翌日に内合 · 121日目 · 2258回</title></rect>
+<rect fill="#256782" x="845.85" y="205.320" width="5.5" height="18.680"><title>翌日に内合 · 122日目 · 2335回</title></rect>
+<rect fill="#256782" x="852.15" y="204.760" width="5.5" height="19.240"><title>翌日に内合 · 123日目 · 2405回</title></rect>
+<rect fill="#256782" x="858.45" y="203.784" width="5.5" height="20.216"><title>翌日に内合 · 124日目 · 2527回</title></rect>
+<rect fill="#256782" x="864.75" y="202.272" width="5.5" height="21.728"><title>翌日に内合 · 125日目 · 2716回</title></rect>
+<rect fill="#256782" x="871.05" y="199.736" width="5.5" height="24.264"><title>翌日に内合 · 126日目 · 3033回</title></rect>
+<rect fill="#256782" x="877.35" y="195.376" width="5.5" height="28.624"><title>翌日に内合 · 127日目 · 3578回</title></rect>
+<rect fill="#256782" x="883.65" y="183.736" width="5.5" height="40.264"><title>翌日に内合 · 128日目 · 5033回</title></rect>
+<rect fill="#256782" x="889.95" y="170.192" width="5.5" height="53.808"><title>翌日に内合 · 129日目 · 6726回</title></rect>
+<rect fill="#256782" x="896.25" y="206.240" width="5.5" height="17.760"><title>翌日に内合 · 130日目 · 2220回</title></rect>
+<rect fill="#256782" x="902.55" y="223.952" width="5.5" height="0.048"><title>翌日に内合 · 131日目 · 6回</title></rect>
+<text x="180" y="274" font-size="19">留から順行へ</text>
+<g role="img" aria-label="9 \le d \le 15,\quad \bar{d} = 12.07" color="#203348" transform="translate(108.16 298) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="39" href="#chen-TEX-N-39"></use></g><g data-mml-node="mo" transform="translate(777.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(1833.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(2631.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(3687.1,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(4687.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(4965.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(6131.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(6929.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(7985.3,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="32" href="#chen-TEX-N-32" transform="translate(500,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1000,0)"></use><use data-c="30" href="#chen-TEX-N-30" transform="translate(1278,0)"></use><use data-c="37" href="#chen-TEX-N-37" transform="translate(1778,0)"></use></g></g></g>
+</g>
+<rect fill="#994825" x="133.95" y="524.072" width="5.5" height="1.928"><title>留から順行へ · 9日目 · 241回</title></rect>
+<rect fill="#994825" x="140.25" y="340.272" width="5.5" height="185.728"><title>留から順行へ · 10日目 · 23216回</title></rect>
+<rect fill="#994825" x="146.55" y="376.048" width="5.5" height="149.952"><title>留から順行へ · 11日目 · 18744回</title></rect>
+<rect fill="#994825" x="152.85" y="410.888" width="5.5" height="115.112"><title>留から順行へ · 12日目 · 14389回</title></rect>
+<rect fill="#994825" x="159.15" y="418.896" width="5.5" height="107.104"><title>留から順行へ · 13日目 · 13388回</title></rect>
+<rect fill="#994825" x="165.45" y="384.048" width="5.5" height="141.952"><title>留から順行へ · 14日目 · 17744回</title></rect>
+<rect fill="#994825" x="171.75" y="461.456" width="5.5" height="64.544"><title>留から順行へ · 15日目 · 8068回</title></rect>
+<text x="755" y="274" font-size="19">留から逆行へ</text>
+<g role="img" aria-label="97 \le d \le 118,\quad \bar{d} = 105.75" color="#203348" transform="translate(672.66 298) scale(0.014)">
+  <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g data-mml-node="math"><g data-mml-node="mn"><use data-c="39" href="#chen-TEX-N-39"></use><use data-c="37" href="#chen-TEX-N-37" transform="translate(500,0)"></use></g><g data-mml-node="mo" transform="translate(1277.8,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mi" transform="translate(2333.6,0)"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(3131.3,0)"><use data-c="2264" href="#chen-TEX-N-2264"></use></g><g data-mml-node="mn" transform="translate(4187.1,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="31" href="#chen-TEX-N-31" transform="translate(500,0)"></use><use data-c="38" href="#chen-TEX-N-38" transform="translate(1000,0)"></use></g><g data-mml-node="mo" transform="translate(5687.1,0)"><use data-c="2C" href="#chen-TEX-N-2C"></use></g><g data-mml-node="mstyle" transform="translate(5965.1,0)"><g data-mml-node="mspace"></g></g><g data-mml-node="TeXAtom" data-mjx-texclass="ORD" transform="translate(7131.8,0)"><g data-mml-node="mover"><g data-mml-node="mi"><use data-c="1D451" href="#chen-TEX-I-1D451"></use></g><g data-mml-node="mo" transform="translate(427,255) translate(-250 0)"><use data-c="AF" href="#chen-TEX-N-AF"></use></g></g></g><g data-mml-node="mo" transform="translate(7929.6,0)"><use data-c="3D" href="#chen-TEX-N-3D"></use></g><g data-mml-node="mn" transform="translate(8985.3,0)"><use data-c="31" href="#chen-TEX-N-31"></use><use data-c="30" href="#chen-TEX-N-30" transform="translate(500,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(1000,0)"></use><use data-c="2E" href="#chen-TEX-N-2E" transform="translate(1500,0)"></use><use data-c="37" href="#chen-TEX-N-37" transform="translate(1778,0)"></use><use data-c="35" href="#chen-TEX-N-35" transform="translate(2278,0)"></use></g></g></g>
+</g>
+<rect fill="#256782" x="688.35" y="502.912" width="5.5" height="23.088"><title>留から逆行へ · 97日目 · 2886回</title></rect>
+<rect fill="#256782" x="694.65" y="414.392" width="5.5" height="111.608"><title>留から逆行へ · 98日目 · 13951回</title></rect>
+<rect fill="#256782" x="700.95" y="449.728" width="5.5" height="76.272"><title>留から逆行へ · 99日目 · 9534回</title></rect>
+<rect fill="#256782" x="707.25" y="475.824" width="5.5" height="50.176"><title>留から逆行へ · 100日目 · 6272回</title></rect>
+<rect fill="#256782" x="713.55" y="486.656" width="5.5" height="39.344"><title>留から逆行へ · 101日目 · 4918回</title></rect>
+<rect fill="#256782" x="719.85" y="492.760" width="5.5" height="33.240"><title>留から逆行へ · 102日目 · 4155回</title></rect>
+<rect fill="#256782" x="726.15" y="496.416" width="5.5" height="29.584"><title>留から逆行へ · 103日目 · 3698回</title></rect>
+<rect fill="#256782" x="732.45" y="499.360" width="5.5" height="26.640"><title>留から逆行へ · 104日目 · 3330回</title></rect>
+<rect fill="#256782" x="738.75" y="501.144" width="5.5" height="24.856"><title>留から逆行へ · 105日目 · 3107回</title></rect>
+<rect fill="#256782" x="745.05" y="502.528" width="5.5" height="23.472"><title>留から逆行へ · 106日目 · 2934回</title></rect>
+<rect fill="#256782" x="751.35" y="503.520" width="5.5" height="22.480"><title>留から逆行へ · 107日目 · 2810回</title></rect>
+<rect fill="#256782" x="757.65" y="503.736" width="5.5" height="22.264"><title>留から逆行へ · 108日目 · 2783回</title></rect>
+<rect fill="#256782" x="763.95" y="504.032" width="5.5" height="21.968"><title>留から逆行へ · 109日目 · 2746回</title></rect>
+<rect fill="#256782" x="770.25" y="503.648" width="5.5" height="22.352"><title>留から逆行へ · 110日目 · 2794回</title></rect>
+<rect fill="#256782" x="776.55" y="502.720" width="5.5" height="23.280"><title>留から逆行へ · 111日目 · 2910回</title></rect>
+<rect fill="#256782" x="782.85" y="501.784" width="5.5" height="24.216"><title>留から逆行へ · 112日目 · 3027回</title></rect>
+<rect fill="#256782" x="789.15" y="498.968" width="5.5" height="27.032"><title>留から逆行へ · 113日目 · 3379回</title></rect>
+<rect fill="#256782" x="795.45" y="494.560" width="5.5" height="31.440"><title>留から逆行へ · 114日目 · 3930回</title></rect>
+<rect fill="#256782" x="801.75" y="484.496" width="5.5" height="41.504"><title>留から逆行へ · 115日目 · 5188回</title></rect>
+<rect fill="#256782" x="808.05" y="462.864" width="5.5" height="63.136"><title>留から逆行へ · 116日目 · 7892回</title></rect>
+<rect fill="#256782" x="814.35" y="498.560" width="5.5" height="27.440"><title>留から逆行へ · 117日目 · 3430回</title></rect>
+<rect fill="#256782" x="820.65" y="525.072" width="5.5" height="0.928"><title>留から逆行へ · 118日目 · 116回</title></rect>
+</svg>

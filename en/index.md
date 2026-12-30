@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: Start Reading
-      link: /en/posts/hello
+      link: /en/posts/
     - theme: alt
       text: GitHub
       link: https://github.com
@@ -21,7 +21,7 @@ features:
   - icon: 📝
     title: Journal
     details: Everyday life and miracles
-    link: /en/posts/hello
+    link: /en/posts/
   - icon: 📰
     title: Articles
     details: Odds and ends
