@@ -26,7 +26,7 @@ const format = computed(() => new Intl.DateTimeFormat(lang.value, {
           {{ theme.lastUpdated.text }} {{ format.format(entry.updated) }}{{ mounted ? "" : " UTC" }}
         </time>
       </div>
-      <p v-if="entry.description">{{ entry.description }}</p>
+      <p v-if="entry.section.endsWith('/articles') && entry.description">{{ entry.description }}</p>
     </li>
   </ul>
 </template>
